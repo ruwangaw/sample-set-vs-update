@@ -1,0 +1,12 @@
+<h2>Cart Demo</h2>
+<div class="cart-container">
+  <div class="cart-actions">
+    <button mat-raised-button color="primary" (click)="addFiveSet()">Add 5 Items (set)</button>
+    <button mat-raised-button color="accent" (click)="addFiveUpdate()">Add 5 Items (update)</button>
+  </div>
+  <div class="cart-items">
+    @for (item of cartStore.cart(); track item.id) {
+      <div>{{ item.name }} - Qty: {{ item.qty }}</div>
+    }
+  </div>
+</div>

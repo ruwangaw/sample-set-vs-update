@@ -1,0 +1,23 @@
+.cart-container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.cart-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.cart-actions button {
+    cursor: pointer;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
